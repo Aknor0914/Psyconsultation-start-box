@@ -1,0 +1,6 @@
+{
+  "name": "心理咨询启动盒",
+  "description": "通过身体卡、时间卡、关系卡、场景卡与帮助/目标卡等多维主题卡片，引导来访者梳理模糊体验，自动生成心灵叙述卡，支持手动修改、历史心情日记记录、词频分析及心情波动可视化，搭建走向清晰表达与顺畅沟通的桥梁。",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
